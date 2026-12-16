@@ -1,6 +1,8 @@
-# DufilShelf — Product Inventory Manager
+# Product Inventory Manager
 
 A full-stack web application for managing product inventory. Users can register, log in, and manage their own products.
+
+Built in two days as a technical assessment for a job application: the brief set the features, and the design and code are my own.
 
 ---
 
@@ -37,7 +39,7 @@ A full-stack web application for managing product inventory. Users can register,
 
 ```bash
 git clone <repo-url>
-cd Dufilshelf
+cd product-inventory-manager
 ```
 
 ### 2. Start MongoDB
@@ -45,7 +47,7 @@ cd Dufilshelf
 Using Docker:
 
 ```bash
-docker run -d --name dufilshelf-mongo -p 27017:27017 mongo:latest
+docker run -d --name inventory-mongo -p 27017:27017 mongo:latest
 ```
 
 Or use any running local MongoDB instance.
@@ -62,7 +64,7 @@ Edit `server/.env`:
 
 ```
 PORT=3001
-MONGO_URI=mongodb://localhost:27017/dufilshelf
+MONGO_URI=mongodb://localhost:27017/inventory
 JWT_SECRET=<generate with: node -e "console.log(require('crypto').randomBytes(64).toString('hex'))">
 ```
 
@@ -104,7 +106,7 @@ Protected routes require an `Authorization: Bearer <token>` header.
 ## Project Structure
 
 ```
-Dufilshelf/
+product-inventory-manager/
 ├── client/                  # React frontend (Vite)
 │   └── src/
 │       ├── components/      # Navbar, Button, ItemCard, AuthModal

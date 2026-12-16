@@ -7,7 +7,7 @@ export default function Navbar({ onAuthClick }) {
 
   return (
     <header className={styles.navbar}>
-      <span className={styles.logo}>DufilShelf</span>
+      <span className={styles.logo}>Inventory Manager</span>
       <nav className={styles.controls}>
         {user ? (
           <>

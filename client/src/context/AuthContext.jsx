@@ -2,8 +2,8 @@ import { createContext, useContext, useEffect, useState } from 'react';
 
 const AuthContext = createContext(null);
 
-const TOKEN_KEY = 'dufilshelf_token';
-const USER_KEY = 'dufilshelf_user';
+const TOKEN_KEY = 'inventory_token';
+const USER_KEY = 'inventory_user';
 
 export function AuthProvider({ children }) {
   const [token, setToken] = useState(null);
