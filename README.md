@@ -2,8 +2,6 @@
 
 A full-stack web application for managing product inventory. Users can register, log in, and manage their own products.
 
-Built in two days as a technical assessment for a job application: the brief set the features, and the design and code are my own.
-
 ---
 
 ## Features
