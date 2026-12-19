@@ -12,6 +12,8 @@
 }
 
 .logo {
+  flex-shrink: 0; /* the logo keeps its size; the email gives way instead */
+  white-space: nowrap;
   font-size: 1.25rem;
   font-weight: 700;
   color: var(--color-primary);
@@ -19,12 +21,38 @@
 }
 
 .controls {
+  min-width: 0; /* lets the email shrink inside the flex row */
   display: flex;
   align-items: center;
   gap: 1rem;
 }
 
 .welcome {
+  /* A long email is cut short with an ellipsis (…) instead of wrapping
+     and crowding the bar on small screens. */
+  min-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
   font-size: 0.875rem;
   color: var(--color-text-secondary);
+}
+
+/* Phones: tighter padding so the logo and Logout fit on one line */
+@media (max-width: 480px) {
+  .navbar {
+    padding: 0 1rem;
+    gap: 0.75rem;
+  }
+  .controls {
+    gap: 0.5rem;
+  }
+  .logo {
+    font-size: 1.05rem;
+  }
+  /* Too little room to show a useful part of the email, so the greeting is
+     hidden; the Logout button still shows the user is signed in. */
+  .welcome {
+    display: none;
+  }
 }

@@ -11,7 +11,10 @@ export default function Navbar({ onAuthClick }) {
       <nav className={styles.controls}>
         {user ? (
           <>
-            <span className={styles.welcome}>Welcome, {user.email}</span>
+            {/* title shows the full address on hover when it's cut short */}
+            <span className={styles.welcome} title={user.email}>
+              Welcome, {user.email}
+            </span>
             <Button variant="outline" onClick={logout}>
               Logout
             </Button>
